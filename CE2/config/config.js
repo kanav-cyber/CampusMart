@@ -3,7 +3,7 @@ require("dotenv").config();
 module.exports = {
     PORT: parseInt(process.env.PORT, 10) || 5000,
     NODE_ENV: process.env.NODE_ENV || "development",
-    MONGO_URI: process.env.MONGO_URI || "",
+    MONGO_URI: process.env.MONGO_URI || process.env.MONGODB_URI || "",
     JWT_SECRET: process.env.JWT_SECRET || "campusmart_jwt_secret_key_2026",
     CORS_ORIGIN: process.env.CORS_ORIGIN || "*",
     API_PREFIX: "/api",
